@@ -1,0 +1,3 @@
+Welcome to the InductorCalculatorApp wiki!
+
+https://learnabout-electronics.org/ac_theory/inductors04.php#:~:text=The%20military%20standard%20for%20cylindrical,used%20to%20signify%20Military%20Standard.
