@@ -1,5 +1,5 @@
 <p>
-  <img src="https://github.com/BranCann15/InductorCalculatorApp/blob/main/app/src/main/ic_feature_graphic-playstore.webp" title="feature graphic" alt="feature graphic">
+  <img src="https://github.com/bmcano/InductorCalculatorApp/blob/main/app/src/main/ic_feature_graphic-playstore.webp" title="feature graphic" alt="feature graphic">
 </p>
 
 ## Author
@@ -27,14 +27,3 @@ Input the desired inductance value while adhering to proper input guidelines. Se
 - Sharing Inductors: You can share the inductor you have created either by text or by image! To do this click the 3 vertical dots in the top right and select which method you'd like to share.
 
 We value your feedback! If you encounter any bugs or have suggestions for new features, please leave us a message at: brandoncano.development@gmail.com.
-
-
-
-
-Welcome to the InductorCalculatorApp wiki!
-
-https://learnabout-electronics.org/ac_theory/inductors04.php#:~:text=The%20military%20standard%20for%20cylindrical,used%20to%20signify%20Military%20Standard.
-
-https://coil32.net/toroid-air-core-coil.html
-
-https://spiceman.net/inductor-value/
