@@ -4,7 +4,7 @@
        src="https://play.google.com/intl/en_us/badges/images/generic/en-play-badge.png" height="75"/>
 </a>
 
-Current version of the app is `v1.0.1`.
+Current version of the app is `v1.0.2`.
 
 ## Play Store Releases
 
@@ -12,3 +12,4 @@ Current version of the app is `v1.0.1`.
 |---------|--------------|------------------------------------------------------------------------------------------------------|
 | 1.0.0   | 8/3/24       | [Click to View Release Notes](https://github.com/bmcano/InductorCalculatorApp/releases/tag/v1.0.0)   |
 | 1.0.1   | 8/3/24       | [Click to View Release Notes](https://github.com/bmcano/InductorCalculatorApp/releases/tag/v1.0.1)   |
+| 1.0.2   | 8/7/24       | [Click to View Release Notes](https://github.com/bmcano/InductorCalculatorApp/releases/tag/v1.0.2)   |
